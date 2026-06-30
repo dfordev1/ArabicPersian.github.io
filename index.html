@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArabicPersian Quran Dataset Index | Arabic-Script Qur'an Transliterations</title>
+  <meta name="description" content="Browse JSON and CSV Qur'an language datasets for Turkish, Azerbaijani, Kazakh, Kyrgyz, Uzbek, Turkmen, Maltese, and Chechen Arabic-script transliterations.">
+  <meta name="robots" content="index, follow">
+  <meta name="application-name" content="ArabicPersian">
+  <meta name="theme-color" content="#11110f">
+  <link rel="canonical" href="https://dfordev1.github.io/ArabicPersian.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ArabicPersian Quran Dataset Index">
+  <meta property="og:description" content="A JSON-first index for multilingual Qur'an datasets, verse lookup files, dictionaries, and Arabic-script transliteration releases.">
+  <meta property="og:site_name" content="ArabicPersian">
+  <meta property="og:url" content="https://dfordev1.github.io/ArabicPersian.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ArabicPersian Quran Dataset Index">
+  <meta name="twitter:description" content="Browse app-facing JSON and CSV Qur'an datasets across multiple languages.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "ArabicPersian Quran Dataset Index",
+      "description": "A multilingual index of Qur'an language datasets with JSON verse lookups, search indexes, dictionaries, and Arabic-script transliteration outputs.",
+      "keywords": [
+        "Quran dataset",
+        "Arabic script transliteration",
+        "Quran JSON",
+        "Turkish Quran",
+        "Azerbaijani Quran",
+        "Kazakh Quran",
+        "Kyrgyz Quran",
+        "Uzbek Quran",
+        "Turkmen Quran",
+        "Maltese Quran",
+        "Chechen Quran"
+      ],
+      "inLanguage": ["en", "tr", "az", "kk", "ky", "uz", "tk", "mt", "ce"],
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "ArabicPersian"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "name": "Qur'an verse lookup and transliteration JSON files"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "name": "Qur'an transliteration CSV files"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Dataset controls">
+      <div>
+        <p class="eyebrow">ArabicPersian</p>
+        <h1>Multilingual Arabic-script Qur'an reader</h1>
+        <p class="lede">A JSON-first index for the available Qur'an language datasets.</p>
+      </div>
+
+      <label>
+        Language
+        <select id="language-select">
+          <option value="tr">Turkish</option>
+          <option value="az">Azerbaijani</option>
+          <option value="az2">Azerbaijani v2</option>
+          <option value="kk">Kazakh</option>
+          <option value="kkapp">Kazakh app-final</option>
+          <option value="ky">Kyrgyz</option>
+          <option value="uz">Uzbek</option>
+          <option value="tk">Turkmen</option>
+          <option value="mt">Maltese</option>
+          <option value="ce">Chechen</option>
+        </select>
+      </label>
+
+      <label>
+        Search
+        <input id="search-input" type="search" placeholder="Search verse text or reference">
+      </label>
+
+      <div class="meta">
+        <span>RTL-ready</span>
+        <span>Verse lookup</span>
+        <span>JSON files</span>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="reader" aria-labelledby="surah-title">
+        <div class="reader-header">
+          <div>
+            <p class="eyebrow" id="language-label">Turkish</p>
+            <h2 id="surah-title">Surah 1</h2>
+          </div>
+          <p class="reference" id="verse-reference">1:1</p>
+        </div>
+
+        <article class="verse-card">
+          <p class="arabic" id="verse-text">Bismillahirrahmanirrahim</p>
+          <p class="translation" id="verse-translation">Select a language to inspect its primary JSON files.</p>
+        </article>
+
+        <section class="results">
+          <div class="section-title">
+            <h3>Search results</h3>
+            <p id="result-count">0 results</p>
+          </div>
+          <div id="results-list" class="results-list"></div>
+        </section>
+      </section>
+
+      <aside class="panel" aria-label="Selected language files">
+        <section>
+          <h3>Primary JSON</h3>
+          <p id="primary-json">Select a language to see the main JSON file.</p>
+        </section>
+        <section>
+          <h3>Available files</h3>
+          <ul id="file-list"></ul>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <noscript>
+    <section>
+      <h2>Available Quran JSON Datasets</h2>
+      <ul>
+        <li>Turkish: data/releases/turkish/verse_lookup_v4_0.json</li>
+        <li>Azerbaijani: data/releases/azeri/azeri_verse_lookup_final.json</li>
+        <li>Azerbaijani v2: data/releases/azeri_v2/azeri_verse_lookup_v2_perso_arabic.json</li>
+        <li>Kazakh: data/releases/kazakh/kazakh_quran_arabic_script.json</li>
+        <li>Kazakh app-final: data/releases/kazakh_app/kazakh_quran_arabic_script_final.json</li>
+        <li>Kyrgyz: data/releases/kyrgyz/kyrgyz_quran_arabic_script_final.json</li>
+        <li>Uzbek: data/releases/uzbek/uzbek_quran_arabic_script_final.json</li>
+        <li>Turkmen: data/releases/turkmen/Turkmen_PersoArabic_local.json</li>
+        <li>Maltese: data/releases/maltese/maltese_quran_arabic_script.json</li>
+        <li>Chechen: data/source/chechen/chechen_latin_transliteration.json</li>
+      </ul>
+    </section>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
